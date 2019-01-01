@@ -1,2 +1,2 @@
-**Modules used:**  
-Typescript, Babel, Webpack  
+**Third-Party modules used:**  
+Typescript / Babel / Webpack  
